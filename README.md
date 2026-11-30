@@ -33,6 +33,7 @@ antigravity-lookbook-v1.2-skill/
 │   ├── jacc.py                           # JACC Verbatim 컨텍스트 압축 엔진
 │   ├── ingest_transcript.py              # 트랜스크립트 자동 수집기
 │   └── prompt_patches.json               # 불합격 자가교정 프롬프트 패치 DB
+├── rust/                                 # jacc.py 의 Rust 포팅 (동일 출력, `cargo build --release`)
 ├── references/
 │   ├── WORKSPACE_GEMINI_v1.2.md          # 워크스페이스 통합 규칙 v1.2 전문
 │   ├── IMAGE_SEARCH_FAST_ATTACH.md       # Part B 3차 43초 컷 첨부 지침
